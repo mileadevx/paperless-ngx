@@ -163,7 +163,7 @@ jobs:
           archive: false
   merge-and-push:
     name: Merge and Push Manifest
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, linux, x64]
     needs: build-arch
     if: needs.build-arch.outputs.should-push == 'true'
     environment: image-publishing
